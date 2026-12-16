@@ -1,6 +1,6 @@
 # Simulazione di volo del razzo SyLEx bistadio (ArianeGroup)
 
-Simulazione numerica in **C++** del profilo di volo del razzo sonda bistadio **SyLEx**. Il progetto ha lo scopo di mostrare come rimuovendo le assunzioni semplificative e introducendo le principali variabili aerodinamiche, propulsive e gravitazionali si possa ottenere un modello sempre più complesso ma anche più realistico
+Simulazione numerica in **C++** del profilo di volo del razzo sonda bistadio **SyLEx**, e rappresentazione delle sluzioni sottoforma di grafici. Il progetto ha lo scopo di mostrare come rimuovendo le assunzioni semplificative e introducendo le principali variabili aerodinamiche, propulsive e gravitazionali si possa ottenere un modello sempre più complesso ma anche più realistico
 
 ## Caratteristiche del modello fisico
 
