@@ -20,17 +20,17 @@ Simulazione numerica in **C++** del profilo di volo del razzo sonda bistadio **S
 
 ## Output generati
 
-### 1. Profilo di volo suborbitale
+### 1. Profilo di volo
 ![Profilo di Volo SyLEx](traiettoria_sylex.png)
 
 ### 2. Andamento del numero di Mach con la quota
-![Relazione Quota e Mach](mach_quota_sylex.png)
+![Relazione Quota e Mach](quota_Mach.png)
 
 ### 3. Analisi di sensitività sull'angolo di rampa
-![Sensibilità Apogeo](sensibilita_apogeo_sylex.png)
+![Sensibilità Apogeo](sensibilita_apogeo.png)
 
 ### 4. Aerodinamica supersonica: angolo d'urto obliquo $\beta$
-![Angolo d'urto obliquo Beta](urto_obliquo_beta_sylex.png)
+![Angolo d'urto obliquo Beta](beta_Mach.png)
 
 ## Requisiti ed esecuzione
 
