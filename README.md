@@ -5,7 +5,7 @@ Simulazione numerica in **C++** del profilo di volo del razzo sonda bistadio **S
 ## Caratteristiche del modello fisico
 * **Propulsione bistadio e massa variabile:** modellazione della spinta, dell'impulso specifico ($I_{sp}$), del consumo di propellente e della separazione tra primo stadio, secondo stadio e carico utile (*1° e 2° Burnout*).
 * **Curvatura terrestre e gravità:** calcolo della quota reale sul livello del mare e della gittata al suolo (*downrange*) tenendo conto del raggio terrestre ($R_E$) e della variazione gravitazionale con la quota.
-* **Atmosfera standard e aerodinamica supersonica:** profilo continuo di densità e temperatura con l'altitudine, calcolo del **numero di Mach** lungo la traiettoria e determinazione dell'**angolo d'urto obliquo ($\beta$)** sull'ogiva.
+* **Atmosfera standard e aerodinamica supersonica:** profilo continuo di densità e temperatura con l'altitudine, calcolo del *numero di Mach* lungo la traiettoria e determinazione dell'**angolo d'urto obliquo ($\beta$)** sull'ogiva.
 * **Analisi di missione e sensitività:**
   * Calcolo automatico dell'**apogeo** e della durata della fase di **microgravità** sopra la Linea di Kármán ($100\text{ km}$).
   * Studio parametrico al variare dell'angolo di inclinazione iniziale della rampa ($82^\circ - 90^\circ$).
