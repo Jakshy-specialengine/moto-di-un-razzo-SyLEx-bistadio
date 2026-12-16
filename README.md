@@ -1,8 +1,9 @@
 # Simulazione di volo del razzo SyLEx bistadio (ArianeGroup)
 
-Simulazione numerica in **C++** del profilo di volo del razzo sonda bistadio **SyLEx**. Il progetto mostra il passaggio dal modello teorico del moto parabolico ideale a un modello fisico realistico, rimuovendo progressivamente le assunzioni semplificative e introducendo le principali variabili aerodinamiche, propulsive e gravitazionali.
+Simulazione numerica in **C++** del profilo di volo del razzo sonda bistadio **SyLEx**. Il progetto ha lo scopo di mostrare come rimuovendo le assunzioni semplificative e introducendo le principali variabili aerodinamiche, propulsive e gravitazionali si possa ottenere un modello sempre più complesso ma anche più realistico
 
 ## Caratteristiche del modello fisico
+
 * **Propulsione bistadio e massa variabile:** modellazione della spinta, dell'impulso specifico ($I_{sp}$), del consumo di propellente e della separazione tra primo stadio, secondo stadio e carico utile (*1° e 2° Burnout*).
 * **Curvatura terrestre e gravità:** calcolo della quota reale sul livello del mare e della gittata al suolo (*downrange*) tenendo conto del raggio terrestre ($R_E$) e della variazione gravitazionale con la quota.
 * **Atmosfera standard e aerodinamica supersonica:** profilo continuo di densità e temperatura con l'altitudine, calcolo del **numero di Mach** lungo la traiettoria e determinazione dell'**angolo d'urto obliquo ($\beta$)** sull'ogiva.
